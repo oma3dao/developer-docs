@@ -116,7 +116,7 @@ function admin() public view returns (address) {
 After registration, add audit attestation:
 
 **If you have an audit:**
-1. Visit [reputation.oma3.org](https://reputation.oma3.org)
+1. Visit the [OMATrust Portal](https://app.omatrust.org)
 2. Submit audit report
 3. Auditor reviews and issues attestation
 4. Attestation linked to your contract DID

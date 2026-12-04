@@ -229,7 +229,7 @@ Critical warning
 ## 🔗 External Links
 
 - **Registry UI:** https://registry.omatrust.org
-- **Reputation UI:** https://reputation.oma3.org
+- **OMATrust Portal:** https://app.omatrust.org
 - **Specification:** https://github.com/oma3dao/omatrust-docs
 - **Smart Contracts:** https://github.com/oma3dao/app-registry-evm-solidity
 - **Frontend:** https://github.com/oma3dao/app-registry-frontend

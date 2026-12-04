@@ -314,11 +314,17 @@ Metadata:  0xFdd87eA429D963eCB671D409128dC94BFf5f0694
 Resolver:  0x77E058106762AeA4A567f2919Ef896bb6A82f914
 ```
 
-### Mainnet (Planned)
+### Mainnet Network
 
-**Network:** OMAchain Mainnet  
-**Chain ID:** 999999 (TBD)  
-**Status:** Coming soon
+| Parameter | Value |
+|---|---|
+| Network | OMAChain Mainnet |
+| Chain ID | `6623` |
+| RPC | `https://rpc.omachain.org/` |
+| Explorer | `https://explorer.omachain.org/` |
+| Currency | OMA (18 decimals) |
+
+These are network parameters, not confirmation of an App Registry mainnet deployment. The contract addresses above are testnet-only. See [wallet setup](/portal/add-omachain-wallet) for the canonical mainnet settings.
 
 ## Security Model
 

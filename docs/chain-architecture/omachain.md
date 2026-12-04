@@ -5,7 +5,7 @@ title: Infrastructure & Deployment
 # Infrastructure & Deployment
 
 :::caution Draft Documentation
-Infrastructure details are subject to change. Contract addresses are for testnet only. Mainnet deployment plans may evolve. Check [GitHub](https://github.com/oma3dao) for latest contract addresses.
+Infrastructure details are subject to change. Contract addresses on this page are for testnet only; the mainnet network parameters below do not imply that these contracts are deployed there. See [wallet setup](/portal/add-omachain-wallet) for canonical mainnet settings and [GitHub](https://github.com/oma3dao) for latest contract addresses.
 :::
 
 Technical details about OMATrust's infrastructure, smart contracts, and deployment architecture.
@@ -214,15 +214,16 @@ Contracts:
 Status: Live (testnet)
 ```
 
-#### OMAchain Mainnet (Planned)
+#### OMAChain Mainnet
 
 ```yaml
-Network: OMAchain Mainnet
-Chain ID: 999999 (TBD)
-RPC: https://rpc.chain.oma3.org/
-Explorer: https://explorer.chain.oma3.org/
+Network: OMAChain Mainnet
+Chain ID: 6623
+RPC: https://rpc.omachain.org/
+Explorer: https://explorer.omachain.org/
 
-Status: Coming Q2 2025
+Currency: OMA
+Decimals: 18
 ```
 
 ### Frontend Applications
@@ -246,7 +247,7 @@ Features:
 #### Reputation UI
 
 ```yaml
-URL: https://reputation.oma3.org
+URL: https://app.omatrust.org
 Repository: github.com/oma3dao/rep-attestation-frontend
 Framework: Next.js 14
 Hosting: Vercel
@@ -352,7 +353,7 @@ Benefits:
 - Primary: OMAchain testnet RPC
 - Backup: Thirdweb RPC Edge (with client ID)
 
-**Mainnet (future):**
+**Mainnet:**
 - Primary: OMAchain mainnet RPC
 - Fallbacks: Alchemy, Infura, Public RPCs
 
