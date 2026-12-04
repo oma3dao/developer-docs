@@ -1,14 +1,17 @@
 ---
 title: View Reputation
+draft: true
 ---
 
 # View Reputation via the Portal
 
-Look up any service's on-chain attestations and trust score using the OMATrust Portal.
+:::info Planned feature
+Viewing reputation in the portal is not yet available. The following describes the planned experience. Use the [SDK](/sdk/getting-started) to query attestations today.
+:::
 
 ## Searching for a Service
 
-1. Navigate to the Reputation Portal at [https://reputation.oma3.org](https://reputation.oma3.org)
+1. Navigate to the [OMATrust Portal](https://app.omatrust.org)
 2. Enter a service DID (e.g., `did:web:example.com`) in the search field
 3. The portal displays all attestations associated with that service
 

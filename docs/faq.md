@@ -180,7 +180,7 @@ For advanced features (programmatic access, custom contracts), blockchain knowle
 **Manual (paid/requested):**
 - Security audits - Contact audit firms
 - Compliance certifications - Get certified, submit proof
-- User reviews - Encourage users to visit reputation.oma3.org
+- User reviews - Encourage users to visit [the OMATrust Portal](https://app.omatrust.org)
 
 ### How long do attestations last?
 
@@ -365,7 +365,7 @@ Gas costs vary with network congestion.
 ### What if a service is malicious?
 
 **Report it:**
-1. Flag on reputation.oma3.org
+1. Flag on the OMATrust Portal at https://app.omatrust.org
 2. Alert OMA3 governance
 3. Request attestation revocation from issuers
 
