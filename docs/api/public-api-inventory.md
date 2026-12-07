@@ -12,7 +12,7 @@ Canonical public APIs are exposed through:
 https://api.omatrust.org/v1
 ```
 
-Product frontends such as `registry.omatrust.org` and `reputation.omatrust.org` may still expose application-local routes, but those should be treated as implementation details unless they are also documented here.
+Product frontends such as `registry.omatrust.org` and `app.omatrust.org` may still expose application-local routes, but those should be treated as implementation details unless they are also documented here.
 
 The Artifact Trust API is available through the API gateway at
 `/v1/artifact-trust`. Prefer that public URL over backend-origin paths.

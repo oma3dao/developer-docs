@@ -197,7 +197,7 @@ mapping(address => bool) private _issuers; // Authorized issuers
 
 ### Networks
 
-#### OMAchain Testnet (Current)
+#### OMAchain Testnet
 
 ```yaml
 Network: OMAchain Testnet
@@ -211,7 +211,7 @@ Contracts:
   Metadata: 0x13aD113D0DE923Ac117c82401e9E1208F09D7F19
   Resolver: 0x7946127D2f517c8584FdBF801b82F54436EC6FC7
 
-Status: Live (testnet)
+Status: Live
 ```
 
 #### OMAChain Mainnet
@@ -224,6 +224,7 @@ Explorer: https://explorer.omachain.org/
 
 Currency: OMA
 Decimals: 18
+Status: Live
 ```
 
 ### Frontend Applications
@@ -281,7 +282,7 @@ GET /api/data-url/{versionedDid}
 ```bash
 # Required
 NEXT_PUBLIC_THIRDWEB_CLIENT_ID=...
-NEXT_PUBLIC_ACTIVE_CHAIN=omachain-testnet
+NEXT_PUBLIC_ACTIVE_CHAIN=omachain-mainnet
 
 # For verification oracle (server-side)
 ISSUER_PRIVATE_KEY=0x...
@@ -608,10 +609,10 @@ npx hardhat resolver-add-issuer \
 ```bash
 # Public (client-side)
 NEXT_PUBLIC_THIRDWEB_CLIENT_ID=...
-NEXT_PUBLIC_ACTIVE_CHAIN=omachain-testnet
-NEXT_PUBLIC_REGISTRY_ADDRESS=0xb493465Bcb2151d5b5BaD19d87f9484c8B8A8e83
-NEXT_PUBLIC_METADATA_ADDRESS=0x13aD113D0DE923Ac117c82401e9E1208F09D7F19
-NEXT_PUBLIC_RESOLVER_ADDRESS=0x7946127D2f517c8584FdBF801b82F54436EC6FC7
+NEXT_PUBLIC_ACTIVE_CHAIN=omachain-mainnet
+NEXT_PUBLIC_REGISTRY_ADDRESS=<verified-mainnet-registry-address>
+NEXT_PUBLIC_METADATA_ADDRESS=<verified-mainnet-metadata-address>
+NEXT_PUBLIC_RESOLVER_ADDRESS=<verified-mainnet-resolver-address>
 
 # Private (server-side, for oracle)
 ISSUER_PRIVATE_KEY=0x... (testnet only)
@@ -619,6 +620,8 @@ ISSUER_PRIVATE_KEY=0x... (testnet only)
 THIRDWEB_SECRET_KEY=...
 THIRDWEB_SERVER_WALLET_ADDRESS=0x...
 ```
+
+Replace all three address placeholders with verified mainnet deployment addresses before deploying. For testnet, use `NEXT_PUBLIC_ACTIVE_CHAIN=omachain-testnet` and the testnet contract addresses in [Networks](#networks). Do not reuse testnet addresses on mainnet.
 
 **Deploy:**
 ```bash

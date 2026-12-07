@@ -490,7 +490,7 @@ See the [Client Integration Guide](./client-attestation) for the client-side flo
 
 Clients who use your service can submit [User Review](/reputation/attestation-types#user-review) attestations — including reviews backed by the receipts your server signs. If a review is inaccurate or unfair, you can respond with a [User Review Response](/reputation/attestation-types#user-review-response) attestation. This is an on-chain response linked to the original review via `refUID`, allowing you to acknowledge, clarify, or dispute the feedback.
 
-User Review Responses don't carry proofs — verification is based on confirming that the responder is the reviewed service (or a verifiable delegate established via [Support Attestations](/reputation/attestation-types#support-attestations)). You can submit a response through the [OMATrust Reputation Portal](https://reputation.omatrust.org) or via the [Delegated Attestation API](/api/delegated-attestation).
+User Review Responses don't carry proofs — verification is based on confirming that the responder is the reviewed service (or a verifiable delegate established via [Support Attestations](/reputation/attestation-types#support-attestations)). You can submit a response through the [OMATrust Reputation Portal](https://app.omatrust.org) or via the [Delegated Attestation API](/api/delegated-attestation).
 
 ## Further Reading
 

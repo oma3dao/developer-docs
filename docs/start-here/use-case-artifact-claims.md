@@ -104,7 +104,7 @@ For a gateway-hosted lookup without an RPC provider, use the
 
 ## Using the Portal (No Code)
 
-You can also publish and verify Responsibility Claims through the [OMATrust Portal](https://reputation.omatrust.org):
+You can also publish and verify Responsibility Claims through the [OMATrust Portal](https://app.omatrust.org):
 
 1. **Publish**: Click "Publish" on the dashboard → select "Responsibility Claim" schema → fill in the artifact DID (or upload a file to compute it) and your responsibility type → submit
 2. **Verify**: Go to the Verify page → select "Artifact" → paste a `did:artifact` or upload a file → view all verified claims

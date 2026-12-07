@@ -29,7 +29,7 @@ The SDK provides high-level functions for listing and filtering attestations. Se
 
 Attestations are stored on-chain via EAS (Ethereum Attestation Service). You can query EAS directly using the [@ethereum-attestation-service/eas-sdk](https://www.npmjs.com/package/@ethereum-attestation-service/eas-sdk) package. See the [EAS documentation](https://docs.attest.org) for SDK usage patterns.
 
-You'll need the OMATrust schema UIDs to filter for specific attestation types. These are published in the [rep-attestation-tools-evm-solidity](https://github.com/oma3dao/rep-attestation-tools-evm-solidity) repository, or you can browse them in the [reputation.omatrust.org](https://reputation.omatrust.org) web interface.
+You'll need the OMATrust schema UIDs to filter for specific attestation types. These are published in the [rep-attestation-tools-evm-solidity](https://github.com/oma3dao/rep-attestation-tools-evm-solidity) repository, or you can browse them in the [app.omatrust.org](https://app.omatrust.org) web interface.
 
 ### Via Indexer APIs
 

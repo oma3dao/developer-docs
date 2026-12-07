@@ -89,7 +89,7 @@ Multiple non-expired, non-revoked Key Bindings can coexist — rotation doesn't 
 
 ## Using the Portal (No Code)
 
-The [OMATrust Portal](https://reputation.omatrust.org) supports Key Binding creation through the attestation form:
+The [OMATrust Portal](https://app.omatrust.org) supports Key Binding creation through the attestation form:
 
 1. Connect your signing wallet
 2. Click "Publish" → select "Key Binding" schema

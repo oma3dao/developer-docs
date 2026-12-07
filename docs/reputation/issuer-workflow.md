@@ -42,7 +42,7 @@ This process exists because an endorsement from an unknown entity or a security 
 
 ## Creating an Attestation
 
-You can create attestations programmatically via the SDK, or use the web interface at [reputation.omatrust.org](https://reputation.omatrust.org) if you prefer a visual workflow.
+You can create attestations programmatically via the SDK, or use the web interface at [app.omatrust.org](https://app.omatrust.org) if you prefer a visual workflow.
 
 ### 1. Choose the Right Schema
 

@@ -11,14 +11,14 @@ In integrated mode, the host page handles EIP-712 signing on behalf of the widge
 
 ### 1. Generate the embed snippet
 
-Same as basic mode — use the [widget builder](https://reputation.omatrust.org/widgets/reviews/create) to generate the iframe snippet.
+Same as basic mode — use the [widget builder](https://app.omatrust.org/widgets/reviews/create) to generate the iframe snippet.
 
 ### 2. Paste the snippet into your site
 
 ```html
 <iframe
   id="omatrust-widget"
-  src="https://reputation.omatrust.org/widgets/reviews/embed?url=myapp.com&contract=0x1234...&chainId=8453&name=My+App"
+  src="https://app.omatrust.org/widgets/reviews/embed?url=myapp.com&contract=0x1234...&chainId=8453&name=My+App"
   width="400"
   height="640"
   style="border:0; width:100%; max-width:400px; background:transparent;"

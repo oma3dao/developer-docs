@@ -71,7 +71,7 @@ See the [Reputation Reference](/sdk/api-reference/reputation-sdk) and [Identity 
 
 ## Real-World Example
 
-For a production example of the SDK in use, see the [rep-attestation-frontend](https://github.com/oma3dao/rep-attestation-frontend) repository — the source for the OMATrust reputation web interface at [reputation.omatrust.org](https://reputation.omatrust.org). It demonstrates attestation submission, delegated attestation flows, proof creation, and controller witness integration.
+For a production example of the SDK in use, see the [rep-attestation-frontend](https://github.com/oma3dao/rep-attestation-frontend) repository — the source for the OMATrust reputation web interface at [app.omatrust.org](https://app.omatrust.org). It demonstrates attestation submission, delegated attestation flows, proof creation, and controller witness integration.
 
 ## Further Reading
 
