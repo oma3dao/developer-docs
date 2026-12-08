@@ -11,7 +11,7 @@ In basic mode, the widget handles wallet connection and signing inside the ifram
 
 ### 1. Generate the embed snippet
 
-Go to the [widget builder](https://reputation.omatrust.org/widgets/reviews/create) and enter:
+Go to the [widget builder](https://app.omatrust.org/widgets/reviews/create) and enter:
 
 - **App URL** — your app's domain (e.g., `myapp.com`)
 - **Contract address** — the contract your users transact with directly
@@ -24,7 +24,7 @@ Click **Generate** and copy the iframe snippet.
 ```html
 <iframe
   id="omatrust-widget"
-  src="https://reputation.omatrust.org/widgets/reviews/embed?url=myapp.com&contract=0x1234...&chainId=8453&name=My+App"
+  src="https://app.omatrust.org/widgets/reviews/embed?url=myapp.com&contract=0x1234...&chainId=8453&name=My+App"
   width="400"
   height="640"
   style="border:0; width:100%; max-width:400px; background:transparent;"

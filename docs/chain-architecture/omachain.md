@@ -5,7 +5,7 @@ title: Infrastructure & Deployment
 # Infrastructure & Deployment
 
 :::caution Draft Documentation
-Infrastructure details are subject to change. Contract addresses are for testnet only. Mainnet deployment plans may evolve. Check [GitHub](https://github.com/oma3dao) for latest contract addresses.
+Infrastructure details are subject to change. Contract addresses on this page are for testnet only; the mainnet network parameters below do not imply that these contracts are deployed there. See [wallet setup](/portal/add-omachain-wallet) for canonical mainnet settings and [GitHub](https://github.com/oma3dao) for latest contract addresses.
 :::
 
 Technical details about OMATrust's infrastructure, smart contracts, and deployment architecture.
@@ -197,7 +197,7 @@ mapping(address => bool) private _issuers; // Authorized issuers
 
 ### Networks
 
-#### OMAchain Testnet (Current)
+#### OMAchain Testnet
 
 ```yaml
 Network: OMAchain Testnet
@@ -211,18 +211,20 @@ Contracts:
   Metadata: 0x13aD113D0DE923Ac117c82401e9E1208F09D7F19
   Resolver: 0x7946127D2f517c8584FdBF801b82F54436EC6FC7
 
-Status: Live (testnet)
+Status: Live
 ```
 
-#### OMAchain Mainnet (Planned)
+#### OMAChain Mainnet
 
 ```yaml
-Network: OMAchain Mainnet
-Chain ID: 999999 (TBD)
-RPC: https://rpc.chain.oma3.org/
-Explorer: https://explorer.chain.oma3.org/
+Network: OMAChain Mainnet
+Chain ID: 6623
+RPC: https://rpc.omachain.org/
+Explorer: https://explorer.omachain.org/
 
-Status: Coming Q2 2025
+Currency: OMA
+Decimals: 18
+Status: Live
 ```
 
 ### Frontend Applications
@@ -246,7 +248,7 @@ Features:
 #### Reputation UI
 
 ```yaml
-URL: https://reputation.oma3.org
+URL: https://app.omatrust.org
 Repository: github.com/oma3dao/rep-attestation-frontend
 Framework: Next.js 14
 Hosting: Vercel
@@ -280,7 +282,7 @@ GET /api/data-url/{versionedDid}
 ```bash
 # Required
 NEXT_PUBLIC_THIRDWEB_CLIENT_ID=...
-NEXT_PUBLIC_ACTIVE_CHAIN=omachain-testnet
+NEXT_PUBLIC_ACTIVE_CHAIN=omachain-mainnet
 
 # For verification oracle (server-side)
 ISSUER_PRIVATE_KEY=0x...
@@ -352,7 +354,7 @@ Benefits:
 - Primary: OMAchain testnet RPC
 - Backup: Thirdweb RPC Edge (with client ID)
 
-**Mainnet (future):**
+**Mainnet:**
 - Primary: OMAchain mainnet RPC
 - Fallbacks: Alchemy, Infura, Public RPCs
 
@@ -607,10 +609,10 @@ npx hardhat resolver-add-issuer \
 ```bash
 # Public (client-side)
 NEXT_PUBLIC_THIRDWEB_CLIENT_ID=...
-NEXT_PUBLIC_ACTIVE_CHAIN=omachain-testnet
-NEXT_PUBLIC_REGISTRY_ADDRESS=0xb493465Bcb2151d5b5BaD19d87f9484c8B8A8e83
-NEXT_PUBLIC_METADATA_ADDRESS=0x13aD113D0DE923Ac117c82401e9E1208F09D7F19
-NEXT_PUBLIC_RESOLVER_ADDRESS=0x7946127D2f517c8584FdBF801b82F54436EC6FC7
+NEXT_PUBLIC_ACTIVE_CHAIN=omachain-mainnet
+NEXT_PUBLIC_REGISTRY_ADDRESS=<verified-mainnet-registry-address>
+NEXT_PUBLIC_METADATA_ADDRESS=<verified-mainnet-metadata-address>
+NEXT_PUBLIC_RESOLVER_ADDRESS=<verified-mainnet-resolver-address>
 
 # Private (server-side, for oracle)
 ISSUER_PRIVATE_KEY=0x... (testnet only)
@@ -618,6 +620,8 @@ ISSUER_PRIVATE_KEY=0x... (testnet only)
 THIRDWEB_SECRET_KEY=...
 THIRDWEB_SERVER_WALLET_ADDRESS=0x...
 ```
+
+Replace all three address placeholders with verified mainnet deployment addresses before deploying. For testnet, use `NEXT_PUBLIC_ACTIVE_CHAIN=omachain-testnet` and the testnet contract addresses in [Networks](#networks). Do not reuse testnet addresses on mainnet.
 
 **Deploy:**
 ```bash

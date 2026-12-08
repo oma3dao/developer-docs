@@ -9,7 +9,7 @@ The OMATrust review widget is an embeddable iframe that lets users rate web3 app
 
 ## How it works
 
-1. The developer enters their app URL, contract address, and chain ID in the [widget builder](https://reputation.omatrust.org/widgets/reviews/create)
+1. The developer enters their app URL, contract address, and chain ID in the [widget builder](https://app.omatrust.org/widgets/reviews/create)
 2. The builder generates an iframe snippet
 3. The developer pastes the snippet into their site
 4. Users open the widget, rate the app, and sign an EAS attestation with their wallet
@@ -60,7 +60,7 @@ There are two paths:
 
 **OMA3 trusted binding** — Contact OMA3 to have the binding attestation issued on your behalf. OMA3 verifies your ownership and submits the Linked Identifier attestation. This is the fastest path for OMA3 member organizations.
 
-**Self-serve binding** — Create the binding yourself using the [OMATrust attestation frontend](https://reputation.omatrust.org). You'll need to provide cryptographic proof that you control both the domain and the contract. Options include DNS TXT records, DID documents, or wallet signatures from a controlling wallet.
+**Self-serve binding** — Create the binding yourself using the [OMATrust attestation frontend](https://app.omatrust.org). You'll need to provide cryptographic proof that you control both the domain and the contract. Options include DNS TXT records, DID documents, or wallet signatures from a controlling wallet.
 
 For full details on the Linked Identifier schema and proof requirements, see [Attestation Types — Linked Identifier](/reputation/attestation-types#linked-identifier).
 

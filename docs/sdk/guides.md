@@ -217,4 +217,4 @@ See the [Reputation SDK Reference](/sdk/api-reference/reputation-sdk) for the fu
 
 ## Real-World Example
 
-For a production example of the SDK in use, see the [rep-attestation-frontend](https://github.com/oma3dao/rep-attestation-frontend) repository — the source for [reputation.omatrust.org](https://reputation.omatrust.org).
+For a production example of the SDK in use, see the [rep-attestation-frontend](https://github.com/oma3dao/rep-attestation-frontend) repository — the source for [app.omatrust.org](https://app.omatrust.org).

@@ -171,6 +171,9 @@ export function TrustBadge() {
 ```
 
 **Or build custom:**
+
+This example calls a review endpoint you implement for your store; it is not a public OMATrust API. Use the [Delegated Attestation API](/api/delegated-attestation) to submit on-chain attestations.
+
 ```typescript
 async function submitReview(did: string, rating: number, comment: string) {
   // User must be verified (proof of personhood)
@@ -182,7 +185,7 @@ async function submitReview(did: string, rating: number, comment: string) {
   };
   
   // Submit to reputation service
-  await fetch('https://reputation.oma3.org/api/reviews', {
+  await fetch('https://store.example.com/api/reviews', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(reviewAttestation)

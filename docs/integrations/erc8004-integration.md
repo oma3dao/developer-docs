@@ -1,5 +1,6 @@
 ---
 title: ERC-8004 Integration
+draft: true
 ---
 
 # ERC-8004 Integration

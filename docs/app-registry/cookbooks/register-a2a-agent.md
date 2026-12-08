@@ -332,6 +332,8 @@ app.post('/chat', async (req, res) => {
 
 ### Track Agent Performance
 
+The monitoring URL below is illustrative; implement it in your own monitoring service.
+
 ```typescript
 interface AgentMetrics {
   totalInteractions: number;
@@ -343,7 +345,7 @@ interface AgentMetrics {
 
 async function trackAgentMetrics(agentDid: string): Promise<AgentMetrics> {
   // Fetch from monitoring service
-  const response = await fetch(`https://reputation.oma3.org/api/agents/${agentDid}/metrics`);
+  const response = await fetch(`https://monitor.example.com/api/agents/${agentDid}/metrics`);
   return response.json();
 }
 ```
@@ -680,9 +682,12 @@ async function callAgentWithSignature(agentEndpoint: string, message: any, walle
 ### Request Attestations
 
 **After proving reliability:**
+
+The issuer URL below is illustrative; replace it with your chosen attestation issuer's endpoint.
+
 ```bash
 # Contact attestation service
-curl -X POST https://reputation.oma3.org/api/request-attestation \
+curl -X POST https://issuer.example.com/api/request-attestation \
   -H "Content-Type: application/json" \
   -d '{
     "did": "did:web:agent.example.com",
