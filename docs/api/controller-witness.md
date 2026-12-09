@@ -134,16 +134,24 @@ Publish a DID document at `https://example.com/.well-known/did.json`:
 
 ```json
 {
-  "@context": ["https://www.w3.org/ns/did/v1"],
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/secp256k1recovery-2020/v2"
+  ],
   "id": "did:web:example.com",
   "verificationMethod": [{
     "id": "did:web:example.com#key-1",
     "type": "EcdsaSecp256k1RecoveryMethod2020",
     "controller": "did:web:example.com",
     "blockchainAccountId": "eip155:66238:0xYourAddress"
-  }]
+  }],
+  "assertionMethod": ["did:web:example.com#key-1"]
 }
 ```
+
+- `verificationMethod` defines the key; `assertionMethod` references that key to authorize it to sign assertions, such as attestations, on behalf of the DID subject.
+- The recovery-suite `@context` supplies the JSON-LD definitions for `EcdsaSecp256k1RecoveryMethod2020` and its `blockchainAccountId` field.
+- `authentication` and the document-level `controller` property are intentionally omitted. Assertion authorization does not grant authentication permission or establish ownership. The key's `verificationMethod.controller` remains required and identifies the DID that controls the verification method; it is distinct from the document-level `controller` property, which identifies who can change the DID document.
 
 ## Controller Witness Schema
 
